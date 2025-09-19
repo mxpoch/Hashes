@@ -1,0 +1,2 @@
+SHA256 (ASC_Wrapup.zip) = 85a8e957e5809086920c0e7e29c1d69c5966b5a84fc7e0fdb64cb23159bffacf
+SHA256 (Spiking_Paper_Draft.docx) = 363bb4da55b57a18eaf9d008846360cc4cbb74251955b2c8f0a099325936e0f7
